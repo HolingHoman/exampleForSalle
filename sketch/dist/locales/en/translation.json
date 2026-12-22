@@ -144,6 +144,9 @@
 		},
 		"products": {
 			"notFound": "No data available",
+			"productNotFound": "Product not found or deleted",
+			"backToShop": "Back to shop",
+			"loginToBuy": "Log in to purchase",
 			"free": "Free",
 			"server": "Server",
 			"amount": "Amount",

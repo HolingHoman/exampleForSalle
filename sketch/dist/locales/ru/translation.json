@@ -144,6 +144,9 @@
 		},
 		"products": {
 			"notFound": "Данных нет",
+			"productNotFound": "Товар не найден или удалён",
+			"backToShop": "Вернуться в магазин",
+			"loginToBuy": "Войдите для покупки",
 			"free": "Бесплатно",
 			"server": "Сервер",
 			"amount": "Сумма",
